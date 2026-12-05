@@ -5,4 +5,4 @@ category: "general"
 published: true
 ---
 
-Students bring different interests and experience levels. Check the prerequisites on each workshop's Luma page to find a suitable session. If you're unsure, [contact our team](/contact) and we'll help you choose.
+Students bring different interests and experience levels. Each new workshop listing will note suggested prerequisites so you can choose a suitable session. If you're unsure, [contact our team](/contact) and we'll help you choose.

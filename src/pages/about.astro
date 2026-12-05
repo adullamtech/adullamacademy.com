@@ -9,6 +9,7 @@ import CoreValue from "../components/CoreValue.astro";
 import FAQ from "../components/FAQ.astro";
 import CTA from "../components/CTA.astro";
 import { getCollection } from "astro:content";
+import { WORKSHOPS_UPDATES_LINK } from "../data/links";
 
 // Fetch FAQs from content collection
 const faqs = await getCollection("faq", ({ data }) => {
@@ -356,7 +357,7 @@ const teamMembers = [
   <CTA
     headline="Join the Mission"
     subtext="Invest in your child's effectiveness as a Kingdom leader in the age of innovation."
-    primaryCTA="Explore Free Workshops"
-    primaryLink="https://luma.com/aduaca"
+    primaryCTA="Join the Interest List"
+    primaryLink={WORKSHOPS_UPDATES_LINK}
   />
 </BaseLayout>

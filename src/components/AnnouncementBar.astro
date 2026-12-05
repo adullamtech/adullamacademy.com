@@ -17,7 +17,7 @@
  * @prop {boolean} dismissible - Whether the bar can be dismissed (default: true)
  */
 
-import { REGISTER_LINK } from '../data/links';
+import { isExternalLink, REGISTER_LINK } from '../data/links';
 
 interface Props {
   message: string;
@@ -48,8 +48,8 @@ const {
     {link && (
       <a 
         href={link}
-        target={link === REGISTER_LINK ? "_blank" : undefined}
-        rel={link === REGISTER_LINK ? "noopener noreferrer" : undefined}
+        target={isExternalLink(link) ? "_blank" : undefined}
+        rel={isExternalLink(link) ? "noopener noreferrer" : undefined}
         class="inline-flex items-center gap-1 bg-navy-900 text-gold-400 px-3 py-1 rounded-full text-xs font-bold hover:bg-navy-800 transition-colors duration-300"
       >
         {linkText}

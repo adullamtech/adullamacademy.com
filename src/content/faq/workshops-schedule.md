@@ -5,4 +5,6 @@ category: "program"
 published: true
 ---
 
-Workshops run on a rolling basis, usually around every two weeks. The duration and timing vary by session. <a href="https://luma.com/aduaca" target="_blank" rel="noopener noreferrer">Our Luma calendar</a> has the current dates, times, and details.
+Workshops usually run on a rolling basis, around every two weeks during a season, and the duration and timing vary by session.
+
+Our 2026 series has concluded for the year. <a href="https://aduaca.fillout.com/join-online" target="_blank" rel="noopener noreferrer">Join the interest list</a> to be first to hear when next year's dates are announced.

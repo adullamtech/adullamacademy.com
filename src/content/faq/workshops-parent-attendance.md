@@ -5,4 +5,4 @@ category: "general"
 published: true
 ---
 
-Parents are encouraged to help their child get set up and celebrate what they create. Check the individual workshop listing for any supervision requirements, and contact us if your child needs additional support.
+Parents are encouraged to help their child get set up and celebrate what they create. Each workshop listing will note any supervision requirements, and you can always contact us if your child needs additional support.

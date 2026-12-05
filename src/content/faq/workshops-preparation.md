@@ -5,4 +5,4 @@ category: "program"
 published: true
 ---
 
-Check each workshop's Luma listing for preparation, software, or equipment requirements. We encourage students to keep exploring and practising what they learn after the session.
+Each workshop lists its own preparation, software, or equipment requirements when it is announced. There is no required homework between sessions, though we encourage students to keep exploring and practising what they learn.

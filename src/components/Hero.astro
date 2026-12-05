@@ -24,7 +24,7 @@
  * @prop {boolean} showParticles - Show animated particles
  */
 
-import { REGISTER_LINK } from '../data/links';
+import { isExternalLink, REGISTER_LINK } from '../data/links';
 import { getCollection } from 'astro:content';
 
 interface Props {
@@ -150,8 +150,8 @@ const sortedHeroIndicators = heroIndicators.sort((a, b) => (a.data.order || 99) 
       >
         <a 
           href={primaryLink}
-          target={primaryLink === REGISTER_LINK ? "_blank" : undefined}
-          rel={primaryLink === REGISTER_LINK ? "noopener noreferrer" : undefined}
+          target={isExternalLink(primaryLink) ? "_blank" : undefined}
+          rel={isExternalLink(primaryLink) ? "noopener noreferrer" : undefined}
           class="btn-primary text-lg px-8 py-4 inline-flex items-center justify-center gap-2"
           aria-label={`Register for ${headline}`}
         >
@@ -162,8 +162,8 @@ const sortedHeroIndicators = heroIndicators.sort((a, b) => (a.data.order || 99) 
         </a>
         <a 
           href={secondaryLink}
-          target={secondaryLink === REGISTER_LINK ? "_blank" : undefined}
-          rel={secondaryLink === REGISTER_LINK ? "noopener noreferrer" : undefined}
+          target={isExternalLink(secondaryLink) ? "_blank" : undefined}
+          rel={isExternalLink(secondaryLink) ? "noopener noreferrer" : undefined}
           class="btn-secondary text-lg px-8 py-4 inline-flex items-center justify-center gap-2"
           aria-label="Learn more about our workshops"
         >
