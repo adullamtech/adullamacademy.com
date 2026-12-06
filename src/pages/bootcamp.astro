@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import Link from "../components/Link.astro";
 import { AWARDS_VIDEO_LINK, COHORT_UPDATES_LINK } from "../data/links";
 ---
 
@@ -19,14 +20,14 @@ import { AWARDS_VIDEO_LINK, COHORT_UPDATES_LINK } from "../data/links";
         <p class="text-navy-600 text-lg leading-relaxed mt-6">Cohorts remain part of the Academy's future, and our free workshops for ages 8–16 have wrapped for the year.</p>
         <p class="text-navy-600 leading-relaxed mt-4">Join the interest list once and we'll let you know about new workshop dates and future cohorts alike.</p>
         <div class="mt-8 flex flex-col items-start gap-5">
-          <a href={COHORT_UPDATES_LINK} target="_blank" rel="noopener noreferrer" class="btn-primary">Join the Interest List <span aria-hidden="true">↗</span></a>
+          <Link href={COHORT_UPDATES_LINK} class="btn-primary">Join the Interest List <span aria-hidden="true">↗</span></Link>
           <a href="/workshops" class="inline-block font-semibold underline underline-offset-4">Learn about our workshops ↗</a>
         </div>
       </div>
       <div class="rounded-2xl bg-white border border-navy-900/10 p-8 lg:p-10">
         <h2 class="text-2xl font-bold">See the growth in action.</h2>
         <p class="text-navy-600 leading-relaxed mt-5">Our August 2026 Presentation &amp; Awards Night celebrated student-created films and working AI agents, with feedback from guest judges across investment, education, and leadership.</p>
-        <a href={AWARDS_VIDEO_LINK} target="_blank" rel="noopener noreferrer" class="inline-block mt-7 font-semibold underline underline-offset-4">Celebrate our students' work ↗</a>
+        <Link href={AWARDS_VIDEO_LINK} class="inline-block mt-7 font-semibold underline underline-offset-4">Celebrate our students' work ↗</Link>
         <div class="border-t border-navy-900/10 mt-8 pt-7">
           <h3 class="text-lg font-bold">Questions about future cohorts?</h3>
           <a href="/contact" class="inline-block mt-3 text-navy-600 underline underline-offset-4">Get in touch with our team</a>

@@ -1,6 +1,7 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import WorkshopInvitation from "../components/WorkshopInvitation.astro";
+import Link from "../components/Link.astro";
 import { WORKSHOPS_UPDATES_LINK } from "../data/links";
 ---
 
@@ -10,7 +11,7 @@ import { WORKSHOPS_UPDATES_LINK } from "../data/links";
       <p class="text-gold-300 text-xs uppercase tracking-[0.2em] font-bold mb-5">Adullam Academy workshops</p>
       <h1 class="text-4xl lg:text-6xl font-extrabold max-w-3xl leading-tight">Curiosity is the beginning.<br /><span class="text-gold-300">Let's build on it.</span></h1>
       <p class="text-white/75 text-lg max-w-2xl mt-6">Hands-on technology. Kingdom-first purpose. Our 2026 workshop series has wrapped for the year — join the interest list and be first to know when we start again next year.</p>
-      <a href={WORKSHOPS_UPDATES_LINK} target="_blank" rel="noopener noreferrer" class="btn-primary mt-8">Join the Interest List <span aria-hidden="true">↗</span></a>
+      <Link href={WORKSHOPS_UPDATES_LINK} class="btn-primary mt-8">Join the Interest List <span aria-hidden="true">↗</span></Link>
     </div>
   </section>
   <WorkshopInvitation />

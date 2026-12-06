@@ -13,6 +13,7 @@
  * - Quick navigation links
  */
 
+import Link from "./Link.astro";
 import { REGISTER_LINK } from "../data/links";
 
 // Social links configuration
@@ -115,15 +116,13 @@ const currentYear = new Date().getFullYear();
               ))
             }
             <li>
-              <a
+              <Link
                 href={REGISTER_LINK}
-                target="_blank"
-                rel="noopener noreferrer"
                 class="text-gold-500 hover:text-gold-400 hover:pl-2 transition-all duration-300 inline-block font-medium"
                 aria-label="Get workshop and cohort updates"
               >
                 Get Updates ↗
-              </a>
+              </Link>
             </li>
           </ul>
         </div>
@@ -187,10 +186,8 @@ const currentYear = new Date().getFullYear();
         <div class="flex gap-4 mb-8">
           {
             socialLinks.map((social) => (
-              <a
+              <Link
                 href={social.href}
-                target="_blank"
-                rel="noopener noreferrer"
                 class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-gold-500 hover:scale-110 transition-all duration-300 group"
                 aria-label={`Visit our ${social.name}`}
               >
@@ -199,7 +196,7 @@ const currentYear = new Date().getFullYear();
                   viewBox="0 0 24 24"
                   set:html={social.icon}
                 />
-              </a>
+              </Link>
             ))
           }
         </div>
@@ -209,9 +206,9 @@ const currentYear = new Date().getFullYear();
           <p class="text-white/90 mb-4 text-sm">
             Ready to equip your child for the future?
           </p>
-          <a href={REGISTER_LINK} target="_blank" rel="noopener noreferrer" class="btn-primary w-full text-center block" aria-label="Get workshop and cohort updates">
+          <Link href={REGISTER_LINK} class="btn-primary w-full text-center block" aria-label="Get workshop and cohort updates">
             Get Updates ↗
-          </a>
+          </Link>
         </div>
       </div>
     </div>

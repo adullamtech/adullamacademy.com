@@ -24,7 +24,8 @@
  * @prop {boolean} showParticles - Show animated particles
  */
 
-import { isExternalLink, REGISTER_LINK } from '../data/links';
+import Link from './Link.astro';
+import { REGISTER_LINK } from '../data/links';
 import { getCollection } from 'astro:content';
 
 interface Props {
@@ -148,10 +149,8 @@ const sortedHeroIndicators = heroIndicators.sort((a, b) => (a.data.order || 99) 
         class="flex flex-col sm:flex-row gap-4 justify-center animate-on-scroll"
         style="animation-delay: 0.8s;"
       >
-        <a 
+        <Link 
           href={primaryLink}
-          target={isExternalLink(primaryLink) ? "_blank" : undefined}
-          rel={isExternalLink(primaryLink) ? "noopener noreferrer" : undefined}
           class="btn-primary text-lg px-8 py-4 inline-flex items-center justify-center gap-2"
           aria-label={`Register for ${headline}`}
         >
@@ -159,11 +158,9 @@ const sortedHeroIndicators = heroIndicators.sort((a, b) => (a.data.order || 99) 
           <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6" />
           </svg>
-        </a>
-        <a 
+        </Link>
+        <Link 
           href={secondaryLink}
-          target={isExternalLink(secondaryLink) ? "_blank" : undefined}
-          rel={isExternalLink(secondaryLink) ? "noopener noreferrer" : undefined}
           class="btn-secondary text-lg px-8 py-4 inline-flex items-center justify-center gap-2"
           aria-label="Learn more about our workshops"
         >
@@ -171,7 +168,7 @@ const sortedHeroIndicators = heroIndicators.sort((a, b) => (a.data.order || 99) 
           <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
           </svg>
-        </a>
+        </Link>
       </div>
 
       <!-- Trust indicators - Enhanced with glassmorphism -->
