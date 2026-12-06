@@ -317,7 +317,7 @@ Reusable section heading.
 |---------|-----|
 | Registration Form | https://obaodelana.fillout.com/aa |
 | Launch Course | # (placeholder) |
-| Instagram | https://www.instagram.com/_adullam.academy_ |
+| Instagram | https://www.instagram.com/adullamacademyhub/ |
 | LinkedIn | https://www.linkedin.com/company/adullamacademy |
 
 ---
