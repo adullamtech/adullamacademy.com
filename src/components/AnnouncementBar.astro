@@ -17,6 +17,7 @@
  * @prop {boolean} dismissible - Whether the bar can be dismissed (default: true)
  */
 
+import Link from './Link.astro';
 import { REGISTER_LINK } from '../data/links';
 
 interface Props {
@@ -46,17 +47,15 @@ const {
       {message}
     </span>
     {link && (
-      <a 
+      <Link 
         href={link}
-        target={link === REGISTER_LINK ? "_blank" : undefined}
-        rel={link === REGISTER_LINK ? "noopener noreferrer" : undefined}
         class="inline-flex items-center gap-1 bg-navy-900 text-gold-400 px-3 py-1 rounded-full text-xs font-bold hover:bg-navy-800 transition-colors duration-300"
       >
         {linkText}
         <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
         </svg>
-      </a>
+      </Link>
     )}
   </div>
   

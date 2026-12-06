@@ -1,0 +1,32 @@
+---
+/**
+ * Link Component
+ *
+ * Anchor wrapper that applies external-link behaviour in one place:
+ * http(s) destinations open in a new tab with `rel="noopener noreferrer"`,
+ * while internal links stay in the same tab. All other attributes are passed
+ * through, so `target` or `rel` can still be overridden explicitly.
+ *
+ * Usage:
+ *   <Link href="/contact" class="...">Talk to us</Link>
+ *   <Link href={EXTERNAL_URL} class="btn-primary">Join the list ↗</Link>
+ */
+
+import { isExternalLink } from "../data/links";
+
+interface Props {
+  href: string;
+  target?: string;
+  rel?: string;
+  [attribute: string]: unknown;
+}
+
+const { href, target, rel, ...attributes } = Astro.props;
+const isExternal = isExternalLink(href);
+---
+
+<a
+  href={href}
+  target={target ?? (isExternal ? "_blank" : undefined)}
+  rel={rel ?? (isExternal ? "noopener noreferrer" : undefined)}
+  {...attributes}><slot /></a>

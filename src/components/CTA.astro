@@ -22,7 +22,7 @@
  * @prop {string} variant - Visual variant: 'gradient' | 'image' | 'minimal'
  */
 
-import { WORKSHOPS_LINK } from "../data/links";
+import Link from "./Link.astro";
 
 interface Props {
   headline?: string;
@@ -98,10 +98,8 @@ const textClasses = {
 
       <!-- CTA Buttons -->
       <div class="flex flex-col sm:flex-row gap-4 justify-center">
-        <a 
+        <Link 
           href={primaryLink}
-          target={primaryLink === WORKSHOPS_LINK ? "_blank" : undefined}
-          rel={primaryLink === WORKSHOPS_LINK ? "noopener noreferrer" : undefined}
           class="btn-primary text-lg px-8 py-4 inline-flex items-center justify-center gap-2"
           aria-label={`${primaryCTA} for Adullam Academy`}
         >
@@ -109,18 +107,16 @@ const textClasses = {
           <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6" />
           </svg>
-        </a>
+        </Link>
         
         {secondaryCTA && secondaryLink && (
-          <a 
+          <Link 
           href={secondaryLink}
-          target={secondaryLink === WORKSHOPS_LINK ? "_blank" : undefined}
-          rel={secondaryLink === WORKSHOPS_LINK ? "noopener noreferrer" : undefined}
           class={variant === 'minimal' ? 'btn-outline-gold text-lg px-8 py-4' : 'btn-secondary text-lg px-8 py-4'}
           aria-label={`${secondaryCTA} for more details`}
           >
             {secondaryCTA}
-          </a>
+          </Link>
         )}
       </div>
 

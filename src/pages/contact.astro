@@ -10,6 +10,7 @@
  */
 
 import BaseLayout from '../layouts/BaseLayout.astro';
+import Link from '../components/Link.astro';
 import SectionHeader from '../components/SectionHeader.astro';
 import CTA from '../components/CTA.astro';
 import { REGISTER_LINK } from '../data/links';
@@ -78,7 +79,7 @@ const socialLinks = [
         <SectionHeader 
           eyebrow="Fully Online"
           title="Based in Canada, serving globally"
-          description="Have a question about our free workshops for ages 8–16? Connect with our team, or visit Luma for the latest session details."
+          description="Have a question about our free workshops for ages 8–16? Connect with our team, or join the interest list to hear when our next sessions open."
         />
       </div>
       <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 max-w-6xl mx-auto">
@@ -132,10 +133,8 @@ const socialLinks = [
             <h3 class="text-lg font-bold text-navy-900 mb-4">Follow Us</h3>
             <div class="flex gap-4">
               {socialLinks.map((social) => (
-                <a
+                <Link
                   href={social.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
                   class="w-12 h-12 rounded-full bg-navy-100 flex items-center justify-center hover:bg-gold-500 hover:scale-110 transition-all duration-300 group"
                   aria-label={`Visit our ${social.name}`}
                 >
@@ -144,7 +143,7 @@ const socialLinks = [
                     viewBox="0 0 24 24"
                     set:html={social.icon}
                   />
-                </a>
+                </Link>
               ))}
             </div>
             <div class="absolute bottom-0 left-0 right-0 h-0.5 bg-linear-to-r from-gold-500 to-gold-300 scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left"></div>
@@ -164,7 +163,7 @@ const socialLinks = [
               <div>
                 <h3 class="text-lg font-bold text-navy-900 mb-2">Global Access</h3>
                 <p class="text-navy-600/80">
-                  We welcome families across Canada and beyond. Visit our Luma calendar for workshop locations, formats, and times.
+                  We welcome families across Canada and beyond. Join our interest list to hear about upcoming workshop dates, formats, and times.
                 </p>
               </div>
             </div>
@@ -172,19 +171,17 @@ const socialLinks = [
           </div>
 
           <div class="p-8 rounded-2xl gradient-navy text-center">
-            <h3 class="text-xl font-bold text-white mb-3">Ready to Register?</h3>
-            <p class="text-white/70 mb-6">Explore free workshops for ages 8–16 and find your child's next opportunity to create.</p>
-            <a 
+            <h3 class="text-xl font-bold text-white mb-3">Be First to Know</h3>
+            <p class="text-white/70 mb-6">Our 2026 workshops have wrapped for the year. Join the interest list and we'll let you know when new dates are announced.</p>
+            <Link 
               href={REGISTER_LINK}
-              target="_blank"
-              rel="noopener noreferrer"
               class="btn-primary inline-flex items-center gap-2"
             >
-              See Workshops on Luma ↗
+              Join the Interest List ↗
               <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6" />
               </svg>
-            </a>
+            </Link>
           </div>
         </div>
       </div>

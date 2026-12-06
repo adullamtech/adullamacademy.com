@@ -13,6 +13,7 @@
  * - White circular background behind logo for visibility
  */
 
+import Link from './Link.astro';
 import { REGISTER_LINK } from '../data/links';
 
 // Navigation links configuration
@@ -76,15 +77,13 @@ const currentPath = Astro.url.pathname;
           </svg>
           Launch Course
         </a> -->
-        <a 
+        <Link 
           href={REGISTER_LINK}
-          target="_blank"
-          rel="noopener noreferrer"
           class="btn-primary"
-          aria-label="Explore free workshops on Luma"
+          aria-label="Get workshop and cohort updates"
         >
-          Free Workshops ↗
-        </a>
+          Get Updates ↗
+        </Link>
       </div>
 
       <!-- Mobile Menu Button -->
@@ -132,14 +131,12 @@ const currentPath = Astro.url.pathname;
             </svg>
             Launch Course
           </a> -->
-          <a 
+          <Link 
             href={REGISTER_LINK}
-            target="_blank"
-            rel="noopener noreferrer"
             class="btn-primary block text-center w-full"
           >
-            Free Workshops ↗
-          </a>
+            Get Updates ↗
+          </Link>
         </div>
       </div>
     </div>
